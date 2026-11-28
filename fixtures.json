@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T07:31:07.991689Z",
+  "generated_at_utc": "2026-11-28T15:25:05.349523Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -166,7 +166,7 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-11-28T07:31:07.991689Z",
+    "retrieved_at_utc": "2026-11-28T15:25:05.349523Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [
@@ -235,7 +235,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-11-28T07:31:07.991689Z",
+    "retrieved_at_utc": "2026-11-28T15:25:05.349523Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
