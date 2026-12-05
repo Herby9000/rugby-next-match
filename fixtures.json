@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T07:30:58.164904Z",
+  "generated_at_utc": "2026-12-05T15:29:47.863682Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -34,259 +34,15 @@
         }
       ],
       "lineup": {
-        "available": true,
-        "source": "ESPN",
-        "source_url": "https://www.espn.co.uk/rugby/lineups/_/gameId/604642/league/267979",
-        "teams": {
-          "img src=\"https://a1.espncdn.com/combiner/i?img=/i/teamlogos/rugby/teams/500/25909.png&h=35&w=35\" data-reactid=\"122\"/>": {
-            "starters": [
-              {
-                "number": "15",
-                "name": "Elliot Daly",
-                "position": "FB"
-              },
-              {
-                "number": "14",
-                "name": "Noah Caluori",
-                "position": "W"
-              },
-              {
-                "number": "13",
-                "name": "Nick Tompkins",
-                "position": "C"
-              },
-              {
-                "number": "12",
-                "name": "Sione Va'enuku",
-                "position": "C"
-              },
-              {
-                "number": "11",
-                "name": "Rotimi Segun",
-                "position": "W"
-              },
-              {
-                "number": "10",
-                "name": "Owen Farrell",
-                "position": "FH"
-              },
-              {
-                "number": "9",
-                "name": "Charlie Bracken",
-                "position": "SH"
-              },
-              {
-                "number": "1",
-                "name": "Phil Brantingham",
-                "position": "P"
-              },
-              {
-                "number": "2",
-                "name": "Jamie George",
-                "position": "H"
-              },
-              {
-                "number": "3",
-                "name": "Marcus Street",
-                "position": "P"
-              },
-              {
-                "number": "4",
-                "name": "George Martin",
-                "position": "L"
-              },
-              {
-                "number": "5",
-                "name": "Hugh Tizard",
-                "position": "L"
-              },
-              {
-                "number": "6",
-                "name": "Maro Itoje",
-                "position": "FL"
-              },
-              {
-                "number": "7",
-                "name": "Ben Earl",
-                "position": "FL"
-              },
-              {
-                "number": "8",
-                "name": "Alfie Barbeary",
-                "position": "N8"
-              }
-            ],
-            "replacements": [
-              {
-                "number": "16",
-                "name": "Theo Dan",
-                "position": "R"
-              },
-              {
-                "number": "17",
-                "name": "Alex O'Driscoll",
-                "position": "R"
-              },
-              {
-                "number": "18",
-                "name": "Alec Clarey",
-                "position": "R"
-              },
-              {
-                "number": "19",
-                "name": "Nick Isiekwe",
-                "position": "R"
-              },
-              {
-                "number": "20",
-                "name": "Nathan Michelow",
-                "position": "R"
-              },
-              {
-                "number": "21",
-                "name": "Andy Onyeama-Christie",
-                "position": "R"
-              },
-              {
-                "number": "22",
-                "name": "Tomos Williams",
-                "position": "R"
-              },
-              {
-                "number": "23",
-                "name": "Max Malins",
-                "position": "R"
-              }
-            ]
-          },
-          "img src=\"https://a1.espncdn.com/combiner/i?img=/i/teamlogos/rugby/teams/500/25907.png&h=35&w=35\" data-reactid=\"208\"/>": {
-            "starters": [
-              {
-                "number": "15",
-                "name": "James Pater",
-                "position": "FB"
-              },
-              {
-                "number": "14",
-                "name": "Ollie Sleightholme",
-                "position": "W"
-              },
-              {
-                "number": "13",
-                "name": "Tommy Freeman",
-                "position": "C"
-              },
-              {
-                "number": "12",
-                "name": "Fraser Dingwall",
-                "position": "C"
-              },
-              {
-                "number": "11",
-                "name": "George Hendy",
-                "position": "W"
-              },
-              {
-                "number": "10",
-                "name": "Anthony Belleau",
-                "position": "FH"
-              },
-              {
-                "number": "9",
-                "name": "Archie McParland",
-                "position": "SH"
-              },
-              {
-                "number": "1",
-                "name": "Emmanuel Iyogun",
-                "position": "P"
-              },
-              {
-                "number": "2",
-                "name": "Curtis Langdon",
-                "position": "H"
-              },
-              {
-                "number": "3",
-                "name": "Luke Green",
-                "position": "P"
-              },
-              {
-                "number": "4",
-                "name": "Tom Lockett",
-                "position": "L"
-              },
-              {
-                "number": "5",
-                "name": "Ed Prowse",
-                "position": "L"
-              },
-              {
-                "number": "6",
-                "name": "Josh Kemeny",
-                "position": "FL"
-              },
-              {
-                "number": "7",
-                "name": "Henry Pollock",
-                "position": "FL"
-              },
-              {
-                "number": "8",
-                "name": "Callum Chick",
-                "position": "N8"
-              }
-            ],
-            "replacements": [
-              {
-                "number": "16",
-                "name": "Robbie Smith",
-                "position": "R"
-              },
-              {
-                "number": "17",
-                "name": "Oliver Scola",
-                "position": "R"
-              },
-              {
-                "number": "18",
-                "name": "Ion Neculai",
-                "position": "R"
-              },
-              {
-                "number": "19",
-                "name": "JJ van der Mescht",
-                "position": "R"
-              },
-              {
-                "number": "20",
-                "name": "Tom Pearson",
-                "position": "R"
-              },
-              {
-                "number": "21",
-                "name": "Jonny Weimann",
-                "position": "R"
-              },
-              {
-                "number": "22",
-                "name": "Rory Hutchinson",
-                "position": "R"
-              },
-              {
-                "number": "23",
-                "name": "Edoardo Todaro",
-                "position": "R"
-              }
-            ]
-          }
-        }
+        "available": false,
+        "message": "Lineups not available yet. They usually appear around 24 hours before kick-off.",
+        "search_url": "https://duckduckgo.com/?q=Saracens%20Men%20vs%20Northampton%20Saints%202026-12-05%20rugby%20lineups%20ESPN"
       },
       "preview": {
         "title": "Saracens Men vs Northampton Saints preview",
         "summary": "Saracens Men face Northampton Saints in Gallagher Prem at StoneX Stadium.",
         "url": "https://duckduckgo.com/?q=Saracens%20Men%20vs%20Northampton%20Saints%20rugby%20match%20preview%202026-12-05",
-        "lineup_note": "Team sheets are available below."
+        "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
       },
       "ai_briefing": {
         "text": "I have never played a minute of rugby, which has never stopped an AI pundit from being loudly certain. Saracens are at home in this Gallagher Prem match at StoneX Stadium. They arrive with two recorded wins: 43–26 over Harlequins and 19–17 at Leicester. Both line-ups are available, with Owen Farrell and Charlie Bracken starting for Saracens and Anthony Belleau and Archie McParland for Northampton. That is evidence, not prophecy, but I am planting my silicon flag anyway: Saracens Men will win by eight points. Northampton may object; my nonexistent boots remain unmoved.",
@@ -410,7 +166,7 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-05T07:30:58.164904Z",
+    "retrieved_at_utc": "2026-12-05T15:29:47.863682Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [
@@ -479,7 +235,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-05T07:30:58.164904Z",
+    "retrieved_at_utc": "2026-12-05T15:29:47.863682Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
