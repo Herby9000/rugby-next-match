@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T14:40:53.369146Z",
+  "generated_at_utc": "2026-12-05T07:30:58.164904Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -34,22 +34,266 @@
         }
       ],
       "lineup": {
-        "available": false,
-        "message": "Lineups not available yet. They usually appear around 24 hours before kick-off.",
-        "search_url": "https://duckduckgo.com/?q=Saracens%20Men%20vs%20Northampton%20Saints%202026-12-05%20rugby%20lineups%20ESPN"
+        "available": true,
+        "source": "ESPN",
+        "source_url": "https://www.espn.co.uk/rugby/lineups/_/gameId/604642/league/267979",
+        "teams": {
+          "img src=\"https://a1.espncdn.com/combiner/i?img=/i/teamlogos/rugby/teams/500/25909.png&h=35&w=35\" data-reactid=\"122\"/>": {
+            "starters": [
+              {
+                "number": "15",
+                "name": "Elliot Daly",
+                "position": "FB"
+              },
+              {
+                "number": "14",
+                "name": "Noah Caluori",
+                "position": "W"
+              },
+              {
+                "number": "13",
+                "name": "Nick Tompkins",
+                "position": "C"
+              },
+              {
+                "number": "12",
+                "name": "Sione Va'enuku",
+                "position": "C"
+              },
+              {
+                "number": "11",
+                "name": "Rotimi Segun",
+                "position": "W"
+              },
+              {
+                "number": "10",
+                "name": "Owen Farrell",
+                "position": "FH"
+              },
+              {
+                "number": "9",
+                "name": "Charlie Bracken",
+                "position": "SH"
+              },
+              {
+                "number": "1",
+                "name": "Phil Brantingham",
+                "position": "P"
+              },
+              {
+                "number": "2",
+                "name": "Jamie George",
+                "position": "H"
+              },
+              {
+                "number": "3",
+                "name": "Marcus Street",
+                "position": "P"
+              },
+              {
+                "number": "4",
+                "name": "George Martin",
+                "position": "L"
+              },
+              {
+                "number": "5",
+                "name": "Hugh Tizard",
+                "position": "L"
+              },
+              {
+                "number": "6",
+                "name": "Maro Itoje",
+                "position": "FL"
+              },
+              {
+                "number": "7",
+                "name": "Ben Earl",
+                "position": "FL"
+              },
+              {
+                "number": "8",
+                "name": "Alfie Barbeary",
+                "position": "N8"
+              }
+            ],
+            "replacements": [
+              {
+                "number": "16",
+                "name": "Theo Dan",
+                "position": "R"
+              },
+              {
+                "number": "17",
+                "name": "Alex O'Driscoll",
+                "position": "R"
+              },
+              {
+                "number": "18",
+                "name": "Alec Clarey",
+                "position": "R"
+              },
+              {
+                "number": "19",
+                "name": "Nick Isiekwe",
+                "position": "R"
+              },
+              {
+                "number": "20",
+                "name": "Nathan Michelow",
+                "position": "R"
+              },
+              {
+                "number": "21",
+                "name": "Andy Onyeama-Christie",
+                "position": "R"
+              },
+              {
+                "number": "22",
+                "name": "Tomos Williams",
+                "position": "R"
+              },
+              {
+                "number": "23",
+                "name": "Max Malins",
+                "position": "R"
+              }
+            ]
+          },
+          "img src=\"https://a1.espncdn.com/combiner/i?img=/i/teamlogos/rugby/teams/500/25907.png&h=35&w=35\" data-reactid=\"208\"/>": {
+            "starters": [
+              {
+                "number": "15",
+                "name": "James Pater",
+                "position": "FB"
+              },
+              {
+                "number": "14",
+                "name": "Ollie Sleightholme",
+                "position": "W"
+              },
+              {
+                "number": "13",
+                "name": "Tommy Freeman",
+                "position": "C"
+              },
+              {
+                "number": "12",
+                "name": "Fraser Dingwall",
+                "position": "C"
+              },
+              {
+                "number": "11",
+                "name": "George Hendy",
+                "position": "W"
+              },
+              {
+                "number": "10",
+                "name": "Anthony Belleau",
+                "position": "FH"
+              },
+              {
+                "number": "9",
+                "name": "Archie McParland",
+                "position": "SH"
+              },
+              {
+                "number": "1",
+                "name": "Emmanuel Iyogun",
+                "position": "P"
+              },
+              {
+                "number": "2",
+                "name": "Curtis Langdon",
+                "position": "H"
+              },
+              {
+                "number": "3",
+                "name": "Luke Green",
+                "position": "P"
+              },
+              {
+                "number": "4",
+                "name": "Tom Lockett",
+                "position": "L"
+              },
+              {
+                "number": "5",
+                "name": "Ed Prowse",
+                "position": "L"
+              },
+              {
+                "number": "6",
+                "name": "Josh Kemeny",
+                "position": "FL"
+              },
+              {
+                "number": "7",
+                "name": "Henry Pollock",
+                "position": "FL"
+              },
+              {
+                "number": "8",
+                "name": "Callum Chick",
+                "position": "N8"
+              }
+            ],
+            "replacements": [
+              {
+                "number": "16",
+                "name": "Robbie Smith",
+                "position": "R"
+              },
+              {
+                "number": "17",
+                "name": "Oliver Scola",
+                "position": "R"
+              },
+              {
+                "number": "18",
+                "name": "Ion Neculai",
+                "position": "R"
+              },
+              {
+                "number": "19",
+                "name": "JJ van der Mescht",
+                "position": "R"
+              },
+              {
+                "number": "20",
+                "name": "Tom Pearson",
+                "position": "R"
+              },
+              {
+                "number": "21",
+                "name": "Jonny Weimann",
+                "position": "R"
+              },
+              {
+                "number": "22",
+                "name": "Rory Hutchinson",
+                "position": "R"
+              },
+              {
+                "number": "23",
+                "name": "Edoardo Todaro",
+                "position": "R"
+              }
+            ]
+          }
+        }
       },
       "preview": {
         "title": "Saracens Men vs Northampton Saints preview",
         "summary": "Saracens Men face Northampton Saints in Gallagher Prem at StoneX Stadium.",
         "url": "https://duckduckgo.com/?q=Saracens%20Men%20vs%20Northampton%20Saints%20rugby%20match%20preview%202026-12-05",
-        "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
+        "lineup_note": "Team sheets are available below."
       },
       "ai_briefing": {
-        "text": "No line-ups yet, so any player-by-player prophecy would be silicon-powered nonsense. I have never laced a boot, but I can read a fixture list: Saracens are at home to Northampton at StoneX Stadium in the Gallagher Prem, after beating Harlequins 43–26 and Leicester Tigers 19–17 in the Prem Rugby Cup. Those are the only form cards on the table, and I am planting my virtual flag firmly: Saracens will win. Northampton may object to being reduced to an away-team label, but the data cupboard is otherwise bare. Prediction: Saracens by 6, while this AI pundit wisely avoids inventing the rest.",
-        "generated_at_utc": "2026-12-04T07:30:58.327157Z",
+        "text": "I have never played a minute of rugby, which has never stopped an AI pundit from being loudly certain. Saracens are at home in this Gallagher Prem match at StoneX Stadium. They arrive with two recorded wins: 43–26 over Harlequins and 19–17 at Leicester. Both line-ups are available, with Owen Farrell and Charlie Bracken starting for Saracens and Anthony Belleau and Archie McParland for Northampton. That is evidence, not prophecy, but I am planting my silicon flag anyway: Saracens Men will win by eight points. Northampton may object; my nonexistent boots remain unmoved.",
+        "generated_at_utc": "2026-12-05T07:31:29.581859Z",
         "model": "qwen3.6:27b",
         "inputs": {
-          "lineups_available": false,
+          "lineups_available": true,
           "recent_results": 2
         }
       }
@@ -166,7 +410,7 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-04T14:40:53.369146Z",
+    "retrieved_at_utc": "2026-12-05T07:30:58.164904Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [
@@ -235,7 +479,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-04T14:40:53.369146Z",
+    "retrieved_at_utc": "2026-12-05T07:30:58.164904Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
@@ -261,6 +505,46 @@
       },
       {
         "position": 2,
+        "team": "Bristol Bears",
+        "played": 6,
+        "won": 4,
+        "drawn": 0,
+        "lost": 2,
+        "points_for": 156,
+        "points_against": 135,
+        "points_difference": 21,
+        "try_bonus_points": 3,
+        "losing_bonus_points": 1,
+        "bonus_points": 4,
+        "points": 20,
+        "form": [
+          "W",
+          "L",
+          "W"
+        ]
+      },
+      {
+        "position": 3,
+        "team": "Bath Rugby",
+        "played": 6,
+        "won": 3,
+        "drawn": 0,
+        "lost": 3,
+        "points_for": 188,
+        "points_against": 211,
+        "points_difference": -23,
+        "try_bonus_points": 5,
+        "losing_bonus_points": 0,
+        "bonus_points": 5,
+        "points": 17,
+        "form": [
+          "L",
+          "W",
+          "L"
+        ]
+      },
+      {
+        "position": 4,
         "team": "Gloucester Rugby",
         "played": 5,
         "won": 3,
@@ -280,7 +564,7 @@
         ]
       },
       {
-        "position": 3,
+        "position": 5,
         "team": "Northampton Saints",
         "played": 5,
         "won": 3,
@@ -300,7 +584,7 @@
         ]
       },
       {
-        "position": 4,
+        "position": 6,
         "team": "Saracens",
         "played": 5,
         "won": 3,
@@ -317,46 +601,6 @@
           "W",
           "L",
           "W"
-        ]
-      },
-      {
-        "position": 5,
-        "team": "Bath Rugby",
-        "played": 5,
-        "won": 3,
-        "drawn": 0,
-        "lost": 2,
-        "points_for": 162,
-        "points_against": 173,
-        "points_difference": -11,
-        "try_bonus_points": 4,
-        "losing_bonus_points": 0,
-        "bonus_points": 4,
-        "points": 16,
-        "form": [
-          "L",
-          "L",
-          "W"
-        ]
-      },
-      {
-        "position": 6,
-        "team": "Bristol Bears",
-        "played": 5,
-        "won": 3,
-        "drawn": 0,
-        "lost": 2,
-        "points_for": 118,
-        "points_against": 109,
-        "points_difference": 9,
-        "try_bonus_points": 2,
-        "losing_bonus_points": 1,
-        "bonus_points": 3,
-        "points": 15,
-        "form": [
-          "L",
-          "W",
-          "L"
         ]
       },
       {
