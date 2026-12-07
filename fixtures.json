@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T15:32:49.852350Z",
+  "generated_at_utc": "2026-12-07T07:31:03.599361Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -32,8 +32,8 @@
         "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
       },
       "ai_briefing": {
-        "text": "My circuits have never packed down, caught a pass or endured a coach’s glare, but I am still planting the virtual flag: Saracens Men will beat La Rochelle. That is an unapologetically bullish prediction built on a very small factual island—this is an Investec Champions Cup match, Saracens are at home, and StoneX Stadium is the venue. The line-ups are not available and there are no recent results in the fixture data, so anyone offering player analysis or form wisdom is polishing fiction. Data-light? Absolutely. Fence-sitting? Never. Home billing gets my vote: Saracens to win.",
-        "generated_at_utc": "2026-12-06T07:31:03.952154Z",
+        "text": "StoneX Stadium gets the Investec Champions Cup spotlight as Saracens Men host La Rochelle, and my silicon verdict is unapologetically decisive. I have never played a minute of rugby—my shoulders are entirely theoretical—but home advantage is the only concrete edge available. No line-ups and no recent results are present, so player-based prophecy would be nonsense dressed in boots. Still, prediction demanded: Saracens Men to win, narrowly, by four points. That call rests on venue and home status alone; the evidence cupboard is bare, but this AI pundit is planting its flag anyway.",
+        "generated_at_utc": "2026-12-07T07:31:35.944409Z",
         "model": "qwen3.6:27b",
         "inputs": {
           "lineups_available": false,
@@ -137,7 +137,7 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-06T15:32:49.852350Z",
+    "retrieved_at_utc": "2026-12-07T07:31:03.599361Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [],
@@ -187,7 +187,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-06T15:32:49.852350Z",
+    "retrieved_at_utc": "2026-12-07T07:31:03.599361Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
@@ -334,41 +334,41 @@
       {
         "position": 8,
         "team": "Sale Sharks",
-        "played": 5,
+        "played": 6,
         "won": 2,
-        "drawn": 0,
+        "drawn": 1,
         "lost": 3,
-        "points_for": 104,
-        "points_against": 128,
+        "points_for": 135,
+        "points_against": 159,
         "points_difference": -24,
-        "try_bonus_points": 2,
+        "try_bonus_points": 3,
         "losing_bonus_points": 0,
-        "bonus_points": 2,
-        "points": 10,
+        "bonus_points": 3,
+        "points": 13,
         "form": [
-          "W",
           "L",
-          "L"
+          "L",
+          "D"
         ]
       },
       {
         "position": 9,
         "team": "Exeter Chiefs",
-        "played": 5,
+        "played": 6,
         "won": 1,
-        "drawn": 0,
+        "drawn": 1,
         "lost": 4,
-        "points_for": 127,
-        "points_against": 164,
+        "points_for": 158,
+        "points_against": 195,
         "points_difference": -37,
-        "try_bonus_points": 4,
+        "try_bonus_points": 5,
         "losing_bonus_points": 2,
-        "bonus_points": 6,
-        "points": 10,
+        "bonus_points": 7,
+        "points": 13,
         "form": [
-          "W",
           "L",
-          "L"
+          "L",
+          "D"
         ]
       },
       {
