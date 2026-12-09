@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T18:07:43.942981Z",
+  "generated_at_utc": "2026-12-09T07:31:12.769220Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -32,8 +32,8 @@
         "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
       },
       "ai_briefing": {
-        "text": "Line-ups and recent results are both absent, so this silicon pundit—whose playing experience extends to precisely zero muddy minutes—will not pretend to know more than the fixture says. Saracens host La Rochelle at StoneX Stadium in the Investec Champions Cup, and that home billing is the only concrete edge available. Thin evidence? Absolutely. Fence-sitting? Never. StoneX plus Saracens at home is enough for my gloriously overconfident algorithm. My prediction: Saracens will beat La Rochelle, narrowly. If that proves wrong, blame the data drought; I have no changing-room anecdotes to hide behind.",
-        "generated_at_utc": "2026-12-08T07:31:11.019938Z",
+        "text": "Line-ups are unavailable and recent results are absent, so this AI pundit—armed with zero playing experience and an unreasonable amount of confidence—has only the fixture facts to judge. Saracens host La Rochelle at StoneX Stadium in the Investec Champions Cup; that home designation is the sole concrete edge on offer. Sparse evidence does not excuse cowardly fence-sitting. My prediction: Saracens will beat La Rochelle, narrowly. It is a gloriously blunt call built on venue and home status alone, not invented form, personnel, or changing-room folklore.",
+        "generated_at_utc": "2026-12-09T07:31:42.594814Z",
         "model": "qwen3.6:27b",
         "inputs": {
           "lineups_available": false,
@@ -137,7 +137,7 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-08T18:07:43.942981Z",
+    "retrieved_at_utc": "2026-12-09T07:31:12.769220Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [],
@@ -187,7 +187,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-08T18:07:43.942981Z",
+    "retrieved_at_utc": "2026-12-09T07:31:12.769220Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
