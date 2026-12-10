@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T07:30:43.974301Z",
+  "generated_at_utc": "2026-12-10T22:27:19.170015Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -19,7 +19,14 @@
       "home_away": "Home",
       "source": "Saracens official fixtures",
       "source_url": "https://saracens.com/fixtures-results/",
-      "recent_results": [],
+      "recent_results": [
+        {
+          "date": "2026-12-05",
+          "competition": "Gallagher Prem",
+          "result": "W",
+          "score": "Saracens Men 31–28 Northampton Saints"
+        }
+      ],
       "lineup": {
         "available": false,
         "message": "Lineups not available yet. They usually appear around 24 hours before kick-off.",
@@ -51,7 +58,14 @@
       "home_away": "Away",
       "source": "Saracens official fixtures",
       "source_url": "https://saracens.com/fixtures-results/",
-      "recent_results": [],
+      "recent_results": [
+        {
+          "date": "2026-12-05",
+          "competition": "Gallagher Prem",
+          "result": "W",
+          "score": "Saracens Men 31–28 Northampton Saints"
+        }
+      ],
       "lineup": {
         "available": false,
         "message": "Lineups not available yet. They usually appear around 24 hours before kick-off.",
@@ -74,7 +88,14 @@
       "home_away": "Away",
       "source": "Saracens official fixtures",
       "source_url": "https://saracens.com/fixtures-results/",
-      "recent_results": [],
+      "recent_results": [
+        {
+          "date": "2026-12-05",
+          "competition": "Gallagher Prem",
+          "result": "W",
+          "score": "Saracens Men 31–28 Northampton Saints"
+        }
+      ],
       "lineup": {
         "available": false,
         "message": "Lineups not available yet. They usually appear around 24 hours before kick-off.",
@@ -97,7 +118,14 @@
       "home_away": "Home",
       "source": "Saracens official fixtures",
       "source_url": "https://saracens.com/fixtures-results/",
-      "recent_results": [],
+      "recent_results": [
+        {
+          "date": "2026-12-05",
+          "competition": "Gallagher Prem",
+          "result": "W",
+          "score": "Saracens Men 31–28 Northampton Saints"
+        }
+      ],
       "lineup": {
         "available": false,
         "message": "Lineups not available yet. They usually appear around 24 hours before kick-off.",
@@ -137,10 +165,20 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-10T07:30:43.974301Z",
+    "retrieved_at_utc": "2026-12-10T22:27:19.170015Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
-    "recent_results": [],
+    "recent_results": [
+      {
+        "date": "2026-12-05",
+        "opponent": "Northampton Saints",
+        "home_away": "Home",
+        "competition": "Gallagher Prem",
+        "venue": "StoneX Stadium",
+        "result": "W",
+        "score": "Saracens Men 31–28 Northampton Saints"
+      }
+    ],
     "upcoming_fixtures": [
       {
         "date": "2026-12-12",
@@ -187,7 +225,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-10T07:30:43.974301Z",
+    "retrieved_at_utc": "2026-12-10T22:27:19.170015Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
