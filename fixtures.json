@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T23:16:53.223213Z",
+  "generated_at_utc": "2026-12-12T07:30:41.667644Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -28,22 +28,266 @@
         }
       ],
       "lineup": {
-        "available": false,
-        "message": "Lineups not available yet. They usually appear around 24 hours before kick-off.",
-        "search_url": "https://duckduckgo.com/?q=Saracens%20Men%20vs%20La%20Rochelle%202026-12-12%20rugby%20lineups%20ESPN"
+        "available": true,
+        "source": "ESPN",
+        "source_url": "https://www.espn.co.uk/rugby/lineups/_/gameId/604264/league/271937",
+        "teams": {
+          "img src=\"https://a1.espncdn.com/combiner/i?img=/i/teamlogos/rugby/teams/500/25909.png&h=35&w=35\" data-reactid=\"122\"/>": {
+            "starters": [
+              {
+                "number": "15",
+                "name": "Elliot Daly",
+                "position": "FB"
+              },
+              {
+                "number": "14",
+                "name": "Noah Caluori",
+                "position": "W"
+              },
+              {
+                "number": "13",
+                "name": "Lucio Cinti",
+                "position": "C"
+              },
+              {
+                "number": "12",
+                "name": "Sione Va'enuku",
+                "position": "C"
+              },
+              {
+                "number": "11",
+                "name": "Rotimi Segun",
+                "position": "W"
+              },
+              {
+                "number": "10",
+                "name": "Owen Farrell",
+                "position": "FH"
+              },
+              {
+                "number": "9",
+                "name": "Charlie Bracken",
+                "position": "SH"
+              },
+              {
+                "number": "1",
+                "name": "Rhys Carre",
+                "position": "P"
+              },
+              {
+                "number": "2",
+                "name": "Jamie George",
+                "position": "H"
+              },
+              {
+                "number": "3",
+                "name": "Marcus Street",
+                "position": "P"
+              },
+              {
+                "number": "4",
+                "name": "George Martin",
+                "position": "L"
+              },
+              {
+                "number": "5",
+                "name": "Hugh Tizard",
+                "position": "L"
+              },
+              {
+                "number": "6",
+                "name": "Juan Martin Gonzalez",
+                "position": "FL"
+              },
+              {
+                "number": "7",
+                "name": "Ben Earl",
+                "position": "FL"
+              },
+              {
+                "number": "8",
+                "name": "Alfie Barbeary",
+                "position": "N8"
+              }
+            ],
+            "replacements": [
+              {
+                "number": "16",
+                "name": "Theo Dan",
+                "position": "R"
+              },
+              {
+                "number": "17",
+                "name": "Phil Brantingham",
+                "position": "R"
+              },
+              {
+                "number": "18",
+                "name": "Corne Weilbach",
+                "position": "R"
+              },
+              {
+                "number": "19",
+                "name": "Olamide Sodeke",
+                "position": "R"
+              },
+              {
+                "number": "20",
+                "name": "Nathan Michelow",
+                "position": "R"
+              },
+              {
+                "number": "21",
+                "name": "Tomos Williams",
+                "position": "R"
+              },
+              {
+                "number": "22",
+                "name": "Finn Keylock",
+                "position": "R"
+              },
+              {
+                "number": "23",
+                "name": "Angus Hall",
+                "position": "R"
+              }
+            ]
+          },
+          "img src=\"https://a1.espncdn.com/combiner/i?img=/i/teamlogos/rugby/teams/500/119318.png&h=35&w=35\" data-reactid=\"208\"/>": {
+            "starters": [
+              {
+                "number": "15",
+                "name": "Davit Niniashvili",
+                "position": "FB"
+              },
+              {
+                "number": "14",
+                "name": "Jack Nowell",
+                "position": "W"
+              },
+              {
+                "number": "13",
+                "name": "David Kriel",
+                "position": "C"
+              },
+              {
+                "number": "12",
+                "name": "Semi Lagivala",
+                "position": "C"
+              },
+              {
+                "number": "11",
+                "name": "Jules Favre",
+                "position": "W"
+              },
+              {
+                "number": "10",
+                "name": "Dillyn Leyds",
+                "position": "FH"
+              },
+              {
+                "number": "9",
+                "name": "Nolann Le Garrec",
+                "position": "SH"
+              },
+              {
+                "number": "1",
+                "name": "Alexandre Kaddouri",
+                "position": "P"
+              },
+              {
+                "number": "2",
+                "name": "Pierre Bourgarit",
+                "position": "H"
+              },
+              {
+                "number": "3",
+                "name": "Aleksandre Kuntelia",
+                "position": "P"
+              },
+              {
+                "number": "4",
+                "name": "Theo McFarland",
+                "position": "L"
+              },
+              {
+                "number": "5",
+                "name": "Watisoni Waqanisaravi",
+                "position": "L"
+              },
+              {
+                "number": "6",
+                "name": "Paul Boudehent",
+                "position": "FL"
+              },
+              {
+                "number": "7",
+                "name": "Andy Timo",
+                "position": "FL"
+              },
+              {
+                "number": "8",
+                "name": "Sam Tuifua",
+                "position": "N8"
+              }
+            ],
+            "replacements": [
+              {
+                "number": "16",
+                "name": "Tolu Latu",
+                "position": "R"
+              },
+              {
+                "number": "17",
+                "name": "Louis Penverne",
+                "position": "R"
+              },
+              {
+                "number": "18",
+                "name": "Sione Ahio",
+                "position": "R"
+              },
+              {
+                "number": "19",
+                "name": "Charles Kante-Samba",
+                "position": "R"
+              },
+              {
+                "number": "20",
+                "name": "Gregory Alldritt",
+                "position": "R"
+              },
+              {
+                "number": "21",
+                "name": "Oscar Jegou",
+                "position": "R"
+              },
+              {
+                "number": "22",
+                "name": "Valentin Bouju",
+                "position": "R"
+              },
+              {
+                "number": "23",
+                "name": "Levani Botia",
+                "position": "R"
+              }
+            ]
+          }
+        }
       },
       "preview": {
         "title": "Saracens Men vs La Rochelle preview",
         "summary": "Saracens Men face La Rochelle in Investec Champions Cup at StoneX Stadium.",
         "url": "https://duckduckgo.com/?q=Saracens%20Men%20vs%20La%20Rochelle%20rugby%20match%20preview%202026-12-12",
-        "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
+        "lineup_note": "Team sheets are available below."
       },
       "ai_briefing": {
-        "text": "Here is the verdict from an AI pundit whose playing experience totals precisely zero minutes: Saracens Men will beat La Rochelle at StoneX Stadium. The line-ups are not available, so any player-based prophecy would be silicon-powered nonsense. What is actually on the record? Saracens are at home in the Investec Champions Cup and arrive after a 31–28 Gallagher Prem win over Northampton Saints. That is a thin evidence file, but I am planting my virtual flag anyway: Saracens by five. Confident? Absolutely. Qualified by lived rugby experience? Spectacularly not.",
-        "generated_at_utc": "2026-12-11T07:31:44.272163Z",
+        "text": "StoneX Stadium hosts Saracens and La Rochelle in the Investec Champions Cup, and my silicon verdict is unapologetically red-and-black. Saracens arrive with a documented 31–28 win over Northampton, while this file supplies no recent La Rochelle results, so the evidence is lopsided rather than luxurious. The listed sides include Owen Farrell and Ben Earl for Saracens, with Jack Nowell and Sam Tuifua opposite. I have precisely zero playing experience—my boots are purely metaphorical—but home billing plus the only recorded result settles it. Prediction: Saracens by six. If that proves wrong, blame the data, not my nonexistent cauliflower ears.",
+        "generated_at_utc": "2026-12-12T07:31:15.871985Z",
         "model": "qwen3.6:27b",
         "inputs": {
-          "lineups_available": false,
+          "lineups_available": true,
           "recent_results": 1
         }
       }
@@ -165,7 +409,7 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-11T23:16:53.223213Z",
+    "retrieved_at_utc": "2026-12-12T07:30:41.667644Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [
@@ -225,7 +469,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-11T23:16:53.223213Z",
+    "retrieved_at_utc": "2026-12-12T07:30:41.667644Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
