@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T21:58:34.492004Z",
+  "generated_at_utc": "2026-12-13T07:31:13.828088Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -37,6 +37,15 @@
         "summary": "Saracens Men face Gloucester Rugby in Gallagher Prem at Kingsholm.",
         "url": "https://duckduckgo.com/?q=Gloucester%20Rugby%20vs%20Saracens%20Men%20rugby%20match%20preview%202026-12-19",
         "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
+      },
+      "ai_briefing": {
+        "text": "Kingsholm hosts a Gallagher Prem argument on 19 December: Gloucester at home, Saracens away. The line-ups are not available, so I’m not pretending to know who starts—or inventing a tactical masterplan from the digital sofa. The one recent result supplied is Saracens’ 31–28 win over Northampton, and that is enough for this AI pundit, whose playing experience totals precisely zero, to plant a flag. Home venue notwithstanding, I’m firmly backing Saracens Men. Prediction: Saracens win by four points. Gloucester may own the postcode; my algorithm owns the unreasonable confidence.",
+        "generated_at_utc": "2026-12-13T07:31:46.118395Z",
+        "model": "qwen3.6:27b",
+        "inputs": {
+          "lineups_available": false,
+          "recent_results": 1
+        }
       }
     },
     {
@@ -58,15 +67,259 @@
         }
       ],
       "lineup": {
-        "available": false,
-        "message": "Lineups not available yet. They usually appear around 24 hours before kick-off.",
-        "search_url": "https://duckduckgo.com/?q=Exeter%20Chiefs%20vs%20Saracens%20Men%202026-12-27%20rugby%20lineups%20ESPN"
+        "available": true,
+        "source": "ESPN",
+        "source_url": "https://www.espn.co.uk/rugby/lineups/_/gameId/604267/league/271937",
+        "teams": {
+          "img src=\"https://a1.espncdn.com/combiner/i?img=/i/teamlogos/rugby/teams/500/116227.png&h=35&w=35\" data-reactid=\"122\"/>": {
+            "starters": [
+              {
+                "number": "15",
+                "name": "Will Haydon-Wood",
+                "position": "FB"
+              },
+              {
+                "number": "14",
+                "name": "Olly Woodburn",
+                "position": "W"
+              },
+              {
+                "number": "13",
+                "name": "Henry Slade",
+                "position": "C"
+              },
+              {
+                "number": "12",
+                "name": "Will Butt",
+                "position": "C"
+              },
+              {
+                "number": "11",
+                "name": "Charlie Poynton",
+                "position": "W"
+              },
+              {
+                "number": "10",
+                "name": "Harvey Skinner",
+                "position": "FH"
+              },
+              {
+                "number": "9",
+                "name": "Stephen Varney",
+                "position": "SH"
+              },
+              {
+                "number": "1",
+                "name": "Nika Abuladze",
+                "position": "P"
+              },
+              {
+                "number": "2",
+                "name": "Max Norey",
+                "position": "H"
+              },
+              {
+                "number": "3",
+                "name": "Josh Iosefa-Scott",
+                "position": "P"
+              },
+              {
+                "number": "4",
+                "name": "Tom Hooper",
+                "position": "L"
+              },
+              {
+                "number": "5",
+                "name": "Andrea Zambonin",
+                "position": "L"
+              },
+              {
+                "number": "6",
+                "name": "Ethan Roots",
+                "position": "FL"
+              },
+              {
+                "number": "7",
+                "name": "Kane James",
+                "position": "FL"
+              },
+              {
+                "number": "8",
+                "name": "Ross Vintcent",
+                "position": "N8"
+              }
+            ],
+            "replacements": [
+              {
+                "number": "16",
+                "name": "Louie Gulley",
+                "position": "R"
+              },
+              {
+                "number": "17",
+                "name": "Ethan Burger",
+                "position": "R"
+              },
+              {
+                "number": "18",
+                "name": "Bachuki Tchumbadze",
+                "position": "R"
+              },
+              {
+                "number": "19",
+                "name": "Harry Wilson",
+                "position": "R"
+              },
+              {
+                "number": "20",
+                "name": "Carwyn Tuipulotu",
+                "position": "R"
+              },
+              {
+                "number": "21",
+                "name": "Sam Wolstenholme",
+                "position": "R"
+              },
+              {
+                "number": "22",
+                "name": "Zack Wimbush",
+                "position": "R"
+              },
+              {
+                "number": "23",
+                "name": "Ben Hammersley",
+                "position": "R"
+              }
+            ]
+          },
+          "img src=\"https://a1.espncdn.com/combiner/i?img=/i/teamlogos/rugby/teams/500/25923.png&h=35&w=35\" data-reactid=\"208\"/>": {
+            "starters": [
+              {
+                "number": "15",
+                "name": "Josh Ioane",
+                "position": "FB"
+              },
+              {
+                "number": "14",
+                "name": "Finn Treacy",
+                "position": "W"
+              },
+              {
+                "number": "13",
+                "name": "Cathal Forde",
+                "position": "C"
+              },
+              {
+                "number": "12",
+                "name": "Bundee Aki",
+                "position": "C"
+              },
+              {
+                "number": "11",
+                "name": "Mack Hansen",
+                "position": "W"
+              },
+              {
+                "number": "10",
+                "name": "Ciaran Frawley",
+                "position": "FH"
+              },
+              {
+                "number": "9",
+                "name": "Colm Reilly",
+                "position": "SH"
+              },
+              {
+                "number": "1",
+                "name": "Billy Bohan",
+                "position": "P"
+              },
+              {
+                "number": "2",
+                "name": "Dave Heffernan",
+                "position": "H"
+              },
+              {
+                "number": "3",
+                "name": "Sam Illo",
+                "position": "P"
+              },
+              {
+                "number": "4",
+                "name": "Darragh Murray",
+                "position": "L"
+              },
+              {
+                "number": "5",
+                "name": "Niall Murray",
+                "position": "L"
+              },
+              {
+                "number": "6",
+                "name": "Cian Prendergast",
+                "position": "FL"
+              },
+              {
+                "number": "7",
+                "name": "Will Connors",
+                "position": "FL"
+              },
+              {
+                "number": "8",
+                "name": "Shamus Hurley-Langton",
+                "position": "N8"
+              }
+            ],
+            "replacements": [
+              {
+                "number": "16",
+                "name": "Matt Victory",
+                "position": "R"
+              },
+              {
+                "number": "17",
+                "name": "Francois van Wyk",
+                "position": "R"
+              },
+              {
+                "number": "18",
+                "name": "Finlay Bealham",
+                "position": "R"
+              },
+              {
+                "number": "19",
+                "name": "David O'Connor",
+                "position": "R"
+              },
+              {
+                "number": "20",
+                "name": "Paul Boyle",
+                "position": "R"
+              },
+              {
+                "number": "21",
+                "name": "Ben Murphy",
+                "position": "R"
+              },
+              {
+                "number": "22",
+                "name": "Daniel Ryan",
+                "position": "R"
+              },
+              {
+                "number": "23",
+                "name": "Sam Gilbert",
+                "position": "R"
+              }
+            ]
+          }
+        }
       },
       "preview": {
         "title": "Exeter Chiefs vs Saracens Men preview",
         "summary": "Saracens Men face Exeter Chiefs in Gallagher Prem at Sandy Park.",
         "url": "https://duckduckgo.com/?q=Exeter%20Chiefs%20vs%20Saracens%20Men%20rugby%20match%20preview%202026-12-27",
-        "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
+        "lineup_note": "Team sheets are available below."
       }
     },
     {
@@ -121,12 +374,35 @@
         "url": "https://duckduckgo.com/?q=Saracens%20Men%27s%20Academy%20%20vs%20Harlequins%20rugby%20match%20preview%202027-01-03",
         "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
       }
+    },
+    {
+      "team": "Saracens Men's Academy ",
+      "opponent": "Gloucester Rugby",
+      "title": "Gloucester Rugby vs Saracens Men's Academy ",
+      "competition": "Academy Rugby",
+      "venue": "Hartpury College",
+      "start_utc": "2027-01-09T13:00:00Z",
+      "home_away": "Away",
+      "source": "Saracens official fixtures",
+      "source_url": "https://saracens.com/fixtures-results/",
+      "recent_results": [],
+      "lineup": {
+        "available": false,
+        "message": "Lineups not available yet. They usually appear around 24 hours before kick-off.",
+        "search_url": "https://duckduckgo.com/?q=Gloucester%20Rugby%20vs%20Saracens%20Men%27s%20Academy%20%202027-01-09%20rugby%20lineups%20ESPN"
+      },
+      "preview": {
+        "title": "Gloucester Rugby vs Saracens Men's Academy  preview",
+        "summary": "Saracens Men's Academy  face Gloucester Rugby in Academy Rugby at Hartpury College.",
+        "url": "https://duckduckgo.com/?q=Gloucester%20Rugby%20vs%20Saracens%20Men%27s%20Academy%20%20rugby%20match%20preview%202027-01-09",
+        "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
+      }
     }
   ],
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-12T21:58:34.492004Z",
+    "retrieved_at_utc": "2026-12-13T07:31:13.828088Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [
@@ -177,7 +453,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-12T21:58:34.492004Z",
+    "retrieved_at_utc": "2026-12-13T07:31:13.828088Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
