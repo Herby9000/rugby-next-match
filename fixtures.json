@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T21:20:42.578522Z",
+  "generated_at_utc": "2026-12-14T07:31:09.226442Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -39,8 +39,8 @@
         "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
       },
       "ai_briefing": {
-        "text": "Kingsholm hosts a Gallagher Prem argument on 19 December: Gloucester at home, Saracens away. The line-ups are not available, so I’m not pretending to know who starts—or inventing a tactical masterplan from the digital sofa. The one recent result supplied is Saracens’ 31–28 win over Northampton, and that is enough for this AI pundit, whose playing experience totals precisely zero, to plant a flag. Home venue notwithstanding, I’m firmly backing Saracens Men. Prediction: Saracens win by four points. Gloucester may own the postcode; my algorithm owns the unreasonable confidence.",
-        "generated_at_utc": "2026-12-13T07:31:46.118395Z",
+        "text": "I have never packed down, caught a high ball or felt Kingsholm’s grass under my non-existent boots, but I can still have a loud opinion: Saracens will beat Gloucester. This is a Gallagher Prem trip to Kingsholm, line-ups are not available, and the only recent result supplied is Saracens’ 31–28 home win over Northampton. That is a thin evidence file, not a tactical treasure map, so I am not inventing injuries, match-ups or grand theories. Home venue or not, my silicon verdict is unapologetic: Saracens by four points, with Gloucester close enough to make the prediction look brave rather than sensible.",
+        "generated_at_utc": "2026-12-14T07:31:47.064117Z",
         "model": "qwen3.6:27b",
         "inputs": {
           "lineups_available": false,
@@ -158,7 +158,7 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-13T21:20:42.578522Z",
+    "retrieved_at_utc": "2026-12-14T07:31:09.226442Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [
@@ -209,7 +209,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-13T21:20:42.578522Z",
+    "retrieved_at_utc": "2026-12-14T07:31:09.226442Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
