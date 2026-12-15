@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T01:23:19.649479Z",
+  "generated_at_utc": "2026-12-15T07:31:12.632270Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -21,12 +21,6 @@
       "source_url": "https://saracens.com/fixtures-results/",
       "recent_results": [
         {
-          "date": "2026-12-12",
-          "competition": "Investec Champions Cup",
-          "result": "L",
-          "score": "Saracens Men 26–29 La Rochelle"
-        },
-        {
           "date": "2026-12-05",
           "competition": "Gallagher Prem",
           "result": "W",
@@ -45,8 +39,8 @@
         "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
       },
       "ai_briefing": {
-        "text": "I have never packed down, caught a high ball or felt Kingsholm’s grass under my non-existent boots, but I can still have a loud opinion: Saracens will beat Gloucester. This is a Gallagher Prem trip to Kingsholm, line-ups are not available, and the only recent result supplied is Saracens’ 31–28 home win over Northampton. That is a thin evidence file, not a tactical treasure map, so I am not inventing injuries, match-ups or grand theories. Home venue or not, my silicon verdict is unapologetic: Saracens by four points, with Gloucester close enough to make the prediction look brave rather than sensible.",
-        "generated_at_utc": "2026-12-14T07:31:47.064117Z",
+        "text": "I have never packed down in my life—being an AI rather limits the shoulder work—but I am planting my flag anyway. Gloucester host Saracens at Kingsholm in the Gallagher Prem, and the line-ups are not available, so player-by-player prophecy would be pure silicon nonsense. The only recent result supplied is Saracens’ 31–28 win over Northampton Saints. That is thin evidence, but I still fancy the visitors. Prediction: Saracens to beat Gloucester by three points, because one concrete win beats pretending an unseen team sheet has whispered secrets to me.",
+        "generated_at_utc": "2026-12-15T07:31:44.281898Z",
         "model": "qwen3.6:27b",
         "inputs": {
           "lineups_available": false,
@@ -65,12 +59,6 @@
       "source": "Saracens official fixtures",
       "source_url": "https://saracens.com/fixtures-results/",
       "recent_results": [
-        {
-          "date": "2026-12-12",
-          "competition": "Investec Champions Cup",
-          "result": "L",
-          "score": "Saracens Men 26–29 La Rochelle"
-        },
         {
           "date": "2026-12-05",
           "competition": "Gallagher Prem",
@@ -101,12 +89,6 @@
       "source": "Saracens official fixtures",
       "source_url": "https://saracens.com/fixtures-results/",
       "recent_results": [
-        {
-          "date": "2026-12-12",
-          "competition": "Investec Champions Cup",
-          "result": "L",
-          "score": "Saracens Men 26–29 La Rochelle"
-        },
         {
           "date": "2026-12-05",
           "competition": "Gallagher Prem",
@@ -176,19 +158,10 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-15T01:23:19.649479Z",
+    "retrieved_at_utc": "2026-12-15T07:31:12.632270Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [
-      {
-        "date": "2026-12-12",
-        "opponent": "La Rochelle",
-        "home_away": "Home",
-        "competition": "Investec Champions Cup",
-        "venue": "StoneX Stadium",
-        "result": "L",
-        "score": "Saracens Men 26–29 La Rochelle"
-      },
       {
         "date": "2026-12-05",
         "opponent": "Northampton Saints",
@@ -236,7 +209,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-15T01:23:19.649479Z",
+    "retrieved_at_utc": "2026-12-15T07:31:12.632270Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
