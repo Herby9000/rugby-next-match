@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T07:31:09.226442Z",
+  "generated_at_utc": "2026-12-15T01:23:19.649479Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -20,6 +20,12 @@
       "source": "Saracens official fixtures",
       "source_url": "https://saracens.com/fixtures-results/",
       "recent_results": [
+        {
+          "date": "2026-12-12",
+          "competition": "Investec Champions Cup",
+          "result": "L",
+          "score": "Saracens Men 26–29 La Rochelle"
+        },
         {
           "date": "2026-12-05",
           "competition": "Gallagher Prem",
@@ -60,6 +66,12 @@
       "source_url": "https://saracens.com/fixtures-results/",
       "recent_results": [
         {
+          "date": "2026-12-12",
+          "competition": "Investec Champions Cup",
+          "result": "L",
+          "score": "Saracens Men 26–29 La Rochelle"
+        },
+        {
           "date": "2026-12-05",
           "competition": "Gallagher Prem",
           "result": "W",
@@ -89,6 +101,12 @@
       "source": "Saracens official fixtures",
       "source_url": "https://saracens.com/fixtures-results/",
       "recent_results": [
+        {
+          "date": "2026-12-12",
+          "competition": "Investec Champions Cup",
+          "result": "L",
+          "score": "Saracens Men 26–29 La Rochelle"
+        },
         {
           "date": "2026-12-05",
           "competition": "Gallagher Prem",
@@ -158,10 +176,19 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-14T07:31:09.226442Z",
+    "retrieved_at_utc": "2026-12-15T01:23:19.649479Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [
+      {
+        "date": "2026-12-12",
+        "opponent": "La Rochelle",
+        "home_away": "Home",
+        "competition": "Investec Champions Cup",
+        "venue": "StoneX Stadium",
+        "result": "L",
+        "score": "Saracens Men 26–29 La Rochelle"
+      },
       {
         "date": "2026-12-05",
         "opponent": "Northampton Saints",
@@ -209,7 +236,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-14T07:31:09.226442Z",
+    "retrieved_at_utc": "2026-12-15T01:23:19.649479Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
