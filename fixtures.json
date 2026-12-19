@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T07:31:23.575042Z",
+  "generated_at_utc": "2026-12-19T11:53:52.344164Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -34,259 +34,15 @@
         }
       ],
       "lineup": {
-        "available": true,
-        "source": "ESPN",
-        "source_url": "https://www.espn.co.uk/rugby/lineups/_/gameId/604645/league/267979",
-        "teams": {
-          "img src=\"https://a1.espncdn.com/combiner/i?img=/i/teamlogos/rugby/teams/500/25900.png&h=35&w=35\" data-reactid=\"122\"/>": {
-            "starters": [
-              {
-                "number": "15",
-                "name": "George Barton",
-                "position": "FB"
-              },
-              {
-                "number": "14",
-                "name": "Ben Loader",
-                "position": "W"
-              },
-              {
-                "number": "13",
-                "name": "Max Llewellyn",
-                "position": "C"
-              },
-              {
-                "number": "12",
-                "name": "Seb Atkinson",
-                "position": "C"
-              },
-              {
-                "number": "11",
-                "name": "Will Knight",
-                "position": "W"
-              },
-              {
-                "number": "10",
-                "name": "Charlie Atkinson",
-                "position": "FH"
-              },
-              {
-                "number": "9",
-                "name": "Caolan Englefield",
-                "position": "SH"
-              },
-              {
-                "number": "1",
-                "name": "Val Rapava-Ruskin",
-                "position": "P"
-              },
-              {
-                "number": "2",
-                "name": "Dewi Lake",
-                "position": "H"
-              },
-              {
-                "number": "3",
-                "name": "Afolabi Fasogbon",
-                "position": "P"
-              },
-              {
-                "number": "4",
-                "name": "Freddie Thomas",
-                "position": "L"
-              },
-              {
-                "number": "5",
-                "name": "Arthur Clark",
-                "position": "L"
-              },
-              {
-                "number": "6",
-                "name": "Lewis Ludlow",
-                "position": "FL"
-              },
-              {
-                "number": "7",
-                "name": "Jac Morgan",
-                "position": "FL"
-              },
-              {
-                "number": "8",
-                "name": "Jack Clement",
-                "position": "N8"
-              }
-            ],
-            "replacements": [
-              {
-                "number": "16",
-                "name": "Jack Innard",
-                "position": "R"
-              },
-              {
-                "number": "17",
-                "name": "Dian Bleuler",
-                "position": "R"
-              },
-              {
-                "number": "18",
-                "name": "Ciaran Knight",
-                "position": "R"
-              },
-              {
-                "number": "19",
-                "name": "Deian Gwynne",
-                "position": "R"
-              },
-              {
-                "number": "20",
-                "name": "Will Trenholm",
-                "position": "R"
-              },
-              {
-                "number": "21",
-                "name": "Dan Robson",
-                "position": "R"
-              },
-              {
-                "number": "22",
-                "name": "Josiah Edwards-Giraud",
-                "position": "R"
-              },
-              {
-                "number": "23",
-                "name": "Ben Redshaw",
-                "position": "R"
-              }
-            ]
-          },
-          "img src=\"https://a1.espncdn.com/combiner/i?img=/i/teamlogos/rugby/teams/500/25909.png&h=35&w=35\" data-reactid=\"208\"/>": {
-            "starters": [
-              {
-                "number": "15",
-                "name": "Elliot Daly",
-                "position": "FB"
-              },
-              {
-                "number": "14",
-                "name": "Noah Caluori",
-                "position": "W"
-              },
-              {
-                "number": "13",
-                "name": "Lucio Cinti",
-                "position": "C"
-              },
-              {
-                "number": "12",
-                "name": "Nick Tompkins",
-                "position": "C"
-              },
-              {
-                "number": "11",
-                "name": "Tobias Elliott",
-                "position": "W"
-              },
-              {
-                "number": "10",
-                "name": "Fergus Burke",
-                "position": "FH"
-              },
-              {
-                "number": "9",
-                "name": "Tomos Williams",
-                "position": "SH"
-              },
-              {
-                "number": "1",
-                "name": "Rhys Carre",
-                "position": "P"
-              },
-              {
-                "number": "2",
-                "name": "Jamie George",
-                "position": "H"
-              },
-              {
-                "number": "3",
-                "name": "Marcus Street",
-                "position": "P"
-              },
-              {
-                "number": "4",
-                "name": "Olamide Sodeke",
-                "position": "L"
-              },
-              {
-                "number": "5",
-                "name": "Hugh Tizard",
-                "position": "L"
-              },
-              {
-                "number": "6",
-                "name": "Maro Itoje",
-                "position": "FL"
-              },
-              {
-                "number": "7",
-                "name": "Juan Martin Gonzalez",
-                "position": "FL"
-              },
-              {
-                "number": "8",
-                "name": "Alfie Barbeary",
-                "position": "N8"
-              }
-            ],
-            "replacements": [
-              {
-                "number": "16",
-                "name": "Theo Dan",
-                "position": "R"
-              },
-              {
-                "number": "17",
-                "name": "Phil Brantingham",
-                "position": "R"
-              },
-              {
-                "number": "18",
-                "name": "Alec Clarey",
-                "position": "R"
-              },
-              {
-                "number": "19",
-                "name": "Andy Onyeama-Christie",
-                "position": "R"
-              },
-              {
-                "number": "20",
-                "name": "Nathan Michelow",
-                "position": "R"
-              },
-              {
-                "number": "21",
-                "name": "Tom James",
-                "position": "R"
-              },
-              {
-                "number": "22",
-                "name": "Max Malins",
-                "position": "R"
-              },
-              {
-                "number": "23",
-                "name": "Sione Va'enuku",
-                "position": "R"
-              }
-            ]
-          }
-        }
+        "available": false,
+        "message": "Lineups not available yet. They usually appear around 24 hours before kick-off.",
+        "search_url": "https://duckduckgo.com/?q=Gloucester%20Rugby%20vs%20Saracens%20Men%202026-12-19%20rugby%20lineups%20ESPN"
       },
       "preview": {
         "title": "Gloucester Rugby vs Saracens Men preview",
         "summary": "Saracens Men face Gloucester Rugby in Gallagher Prem at Kingsholm.",
         "url": "https://duckduckgo.com/?q=Gloucester%20Rugby%20vs%20Saracens%20Men%20rugby%20match%20preview%202026-12-19",
-        "lineup_note": "Team sheets are available below."
+        "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
       },
       "ai_briefing": {
         "text": "I have no playing experience—my scrum is a spreadsheet—but I am firmly backing Saracens at Kingsholm. Both line-ups are published, so the fixture has names rather than vapour; I will not invent what those players might do. Saracens’ explicit evidence is mixed: a 31–28 Gallagher Prem win over Northampton Saints followed by a 26–29 Investec Champions Cup loss to La Rochelle. Gloucester’s recent results are absent, making any grand form verdict synthetic theatre. Still, this is a Gallagher Prem trip, Saracens are the away side, and my silicon flag is planted without apology. Prediction: Saracens to win by three points.",
@@ -420,7 +176,7 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-19T07:31:23.575042Z",
+    "retrieved_at_utc": "2026-12-19T11:53:52.344164Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [
@@ -480,7 +236,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-19T07:31:23.575042Z",
+    "retrieved_at_utc": "2026-12-19T11:53:52.344164Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
