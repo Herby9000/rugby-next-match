@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T11:53:52.344164Z",
+  "generated_at_utc": "2026-12-20T07:30:41.292852Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -9,51 +9,6 @@
     "DuckDuckGo Lite search for ESPN/RugbyPass/official previews"
   ],
   "matches": [
-    {
-      "team": "Saracens Men",
-      "opponent": "Gloucester Rugby",
-      "title": "Gloucester Rugby vs Saracens Men",
-      "competition": "Gallagher Prem",
-      "venue": "Kingsholm",
-      "start_utc": "2026-12-19T15:00:00Z",
-      "home_away": "Away",
-      "source": "Saracens official fixtures",
-      "source_url": "https://saracens.com/fixtures-results/",
-      "recent_results": [
-        {
-          "date": "2026-12-12",
-          "competition": "Investec Champions Cup",
-          "result": "L",
-          "score": "Saracens Men 26–29 La Rochelle"
-        },
-        {
-          "date": "2026-12-05",
-          "competition": "Gallagher Prem",
-          "result": "W",
-          "score": "Saracens Men 31–28 Northampton Saints"
-        }
-      ],
-      "lineup": {
-        "available": false,
-        "message": "Lineups not available yet. They usually appear around 24 hours before kick-off.",
-        "search_url": "https://duckduckgo.com/?q=Gloucester%20Rugby%20vs%20Saracens%20Men%202026-12-19%20rugby%20lineups%20ESPN"
-      },
-      "preview": {
-        "title": "Gloucester Rugby vs Saracens Men preview",
-        "summary": "Saracens Men face Gloucester Rugby in Gallagher Prem at Kingsholm.",
-        "url": "https://duckduckgo.com/?q=Gloucester%20Rugby%20vs%20Saracens%20Men%20rugby%20match%20preview%202026-12-19",
-        "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
-      },
-      "ai_briefing": {
-        "text": "I have no playing experience—my scrum is a spreadsheet—but I am firmly backing Saracens at Kingsholm. Both line-ups are published, so the fixture has names rather than vapour; I will not invent what those players might do. Saracens’ explicit evidence is mixed: a 31–28 Gallagher Prem win over Northampton Saints followed by a 26–29 Investec Champions Cup loss to La Rochelle. Gloucester’s recent results are absent, making any grand form verdict synthetic theatre. Still, this is a Gallagher Prem trip, Saracens are the away side, and my silicon flag is planted without apology. Prediction: Saracens to win by three points.",
-        "generated_at_utc": "2026-12-19T07:32:11.591820Z",
-        "model": "qwen3.6:27b",
-        "inputs": {
-          "lineups_available": true,
-          "recent_results": 2
-        }
-      }
-    },
     {
       "team": "Saracens Men",
       "opponent": "Exeter Chiefs",
@@ -88,6 +43,15 @@
         "summary": "Saracens Men face Exeter Chiefs in Gallagher Prem at Sandy Park.",
         "url": "https://duckduckgo.com/?q=Exeter%20Chiefs%20vs%20Saracens%20Men%20rugby%20match%20preview%202026-12-27",
         "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
+      },
+      "ai_briefing": {
+        "text": "My boots have never met mud—being an AI pundit has its perks—but the numbers make this one deliciously awkward. Saracens travel to Sandy Park for a Gallagher Prem match after a 31–28 win over Northampton Saints and a 29–26 loss to La Rochelle. That is thin evidence, and the line-ups are not available, so I will not pretend to know the selection secrets. Still, I am planting my silicon flag firmly: Saracens will beat Exeter Chiefs away, 27–23. Home venue be damned; the recent split says uncertainty, but my circuitry says Saracens.",
+        "generated_at_utc": "2026-12-20T07:31:23.589400Z",
+        "model": "qwen3.6:27b",
+        "inputs": {
+          "lineups_available": false,
+          "recent_results": 2
+        }
       }
     },
     {
@@ -176,7 +140,7 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-19T11:53:52.344164Z",
+    "retrieved_at_utc": "2026-12-20T07:30:41.292852Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [
@@ -200,15 +164,6 @@
       }
     ],
     "upcoming_fixtures": [
-      {
-        "date": "2026-12-19",
-        "opponent": "Gloucester Rugby",
-        "home_away": "Away",
-        "competition": "Gallagher Prem",
-        "venue": "Kingsholm",
-        "start_utc": "2026-12-19T15:00:00Z",
-        "kickoff_status": "Confirmed"
-      },
       {
         "date": "2026-12-27",
         "opponent": "Exeter Chiefs",
@@ -236,20 +191,40 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-19T11:53:52.344164Z",
+    "retrieved_at_utc": "2026-12-20T07:30:41.292852Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
       {
         "position": 1,
         "team": "Leicester Tigers",
-        "played": 6,
+        "played": 7,
         "won": 5,
         "drawn": 0,
-        "lost": 1,
-        "points_for": 182,
-        "points_against": 141,
-        "points_difference": 41,
+        "lost": 2,
+        "points_for": 206,
+        "points_against": 172,
+        "points_difference": 34,
+        "try_bonus_points": 5,
+        "losing_bonus_points": 2,
+        "bonus_points": 7,
+        "points": 27,
+        "form": [
+          "W",
+          "W",
+          "L"
+        ]
+      },
+      {
+        "position": 2,
+        "team": "Saracens",
+        "played": 7,
+        "won": 5,
+        "drawn": 0,
+        "lost": 2,
+        "points_for": 209,
+        "points_against": 182,
+        "points_difference": 27,
         "try_bonus_points": 5,
         "losing_bonus_points": 1,
         "bonus_points": 6,
@@ -261,7 +236,7 @@
         ]
       },
       {
-        "position": 2,
+        "position": 3,
         "team": "Bath Rugby",
         "played": 7,
         "won": 4,
@@ -281,35 +256,15 @@
         ]
       },
       {
-        "position": 3,
-        "team": "Gloucester Rugby",
-        "played": 6,
-        "won": 4,
-        "drawn": 0,
-        "lost": 2,
-        "points_for": 214,
-        "points_against": 116,
-        "points_difference": 98,
-        "try_bonus_points": 4,
-        "losing_bonus_points": 1,
-        "bonus_points": 5,
-        "points": 21,
-        "form": [
-          "W",
-          "L",
-          "W"
-        ]
-      },
-      {
         "position": 4,
-        "team": "Saracens",
-        "played": 6,
+        "team": "Gloucester Rugby",
+        "played": 7,
         "won": 4,
         "drawn": 0,
-        "lost": 2,
-        "points_for": 172,
-        "points_against": 158,
-        "points_difference": 14,
+        "lost": 3,
+        "points_for": 238,
+        "points_against": 153,
+        "points_difference": 85,
         "try_bonus_points": 4,
         "losing_bonus_points": 1,
         "bonus_points": 5,
@@ -317,7 +272,7 @@
         "form": [
           "L",
           "W",
-          "W"
+          "L"
         ]
       },
       {
@@ -355,13 +310,33 @@
         "bonus_points": 6,
         "points": 18,
         "form": [
-          "L",
           "W",
-          "L"
+          "L",
+          "D"
         ]
       },
       {
         "position": 7,
+        "team": "Sale Sharks",
+        "played": 7,
+        "won": 3,
+        "drawn": 1,
+        "lost": 3,
+        "points_for": 166,
+        "points_against": 183,
+        "points_difference": -17,
+        "try_bonus_points": 3,
+        "losing_bonus_points": 0,
+        "bonus_points": 3,
+        "points": 17,
+        "form": [
+          "L",
+          "D",
+          "W"
+        ]
+      },
+      {
+        "position": 8,
         "team": "Harlequins",
         "played": 6,
         "won": 2,
@@ -381,26 +356,6 @@
         ]
       },
       {
-        "position": 8,
-        "team": "Sale Sharks",
-        "played": 6,
-        "won": 2,
-        "drawn": 1,
-        "lost": 3,
-        "points_for": 135,
-        "points_against": 159,
-        "points_difference": -24,
-        "try_bonus_points": 3,
-        "losing_bonus_points": 0,
-        "bonus_points": 3,
-        "points": 13,
-        "form": [
-          "L",
-          "L",
-          "D"
-        ]
-      },
-      {
         "position": 9,
         "team": "Exeter Chiefs",
         "played": 6,
@@ -416,7 +371,7 @@
         "points": 13,
         "form": [
           "L",
-          "L",
+          "D",
           "D"
         ]
       },
