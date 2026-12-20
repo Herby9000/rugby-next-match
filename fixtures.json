@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T07:30:41.292852Z",
+  "generated_at_utc": "2026-12-20T11:59:25.538905Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -25,12 +25,6 @@
           "competition": "Investec Champions Cup",
           "result": "L",
           "score": "Saracens Men 26–29 La Rochelle"
-        },
-        {
-          "date": "2026-12-05",
-          "competition": "Gallagher Prem",
-          "result": "W",
-          "score": "Saracens Men 31–28 Northampton Saints"
         }
       ],
       "lineup": {
@@ -70,12 +64,6 @@
           "competition": "Investec Champions Cup",
           "result": "L",
           "score": "Saracens Men 26–29 La Rochelle"
-        },
-        {
-          "date": "2026-12-05",
-          "competition": "Gallagher Prem",
-          "result": "W",
-          "score": "Saracens Men 31–28 Northampton Saints"
         }
       ],
       "lineup": {
@@ -135,12 +123,42 @@
         "url": "https://duckduckgo.com/?q=Gloucester%20Rugby%20vs%20Saracens%20Men%27s%20Academy%20%20rugby%20match%20preview%202027-01-09",
         "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
       }
+    },
+    {
+      "team": "Saracens Men",
+      "opponent": "Lions",
+      "title": "Saracens Men vs Lions",
+      "competition": "Investec Champions Cup",
+      "venue": "StoneX Stadium",
+      "start_utc": "2027-01-10T15:15:00Z",
+      "home_away": "Home",
+      "source": "Saracens official fixtures",
+      "source_url": "https://saracens.com/fixtures-results/",
+      "recent_results": [
+        {
+          "date": "2026-12-12",
+          "competition": "Investec Champions Cup",
+          "result": "L",
+          "score": "Saracens Men 26–29 La Rochelle"
+        }
+      ],
+      "lineup": {
+        "available": false,
+        "message": "Lineups not available yet. They usually appear around 24 hours before kick-off.",
+        "search_url": "https://duckduckgo.com/?q=Saracens%20Men%20vs%20Lions%202027-01-10%20rugby%20lineups%20ESPN"
+      },
+      "preview": {
+        "title": "Saracens Men vs Lions preview",
+        "summary": "Saracens Men face Lions in Investec Champions Cup at StoneX Stadium.",
+        "url": "https://duckduckgo.com/?q=Saracens%20Men%20vs%20Lions%20rugby%20match%20preview%202027-01-10",
+        "lineup_note": "Team sheets are not available yet; the daily updater will keep checking."
+      }
     }
   ],
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-20T07:30:41.292852Z",
+    "retrieved_at_utc": "2026-12-20T11:59:25.538905Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [
@@ -152,15 +170,6 @@
         "venue": "StoneX Stadium",
         "result": "L",
         "score": "Saracens Men 26–29 La Rochelle"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Northampton Saints",
-        "home_away": "Home",
-        "competition": "Gallagher Prem",
-        "venue": "StoneX Stadium",
-        "result": "W",
-        "score": "Saracens Men 31–28 Northampton Saints"
       }
     ],
     "upcoming_fixtures": [
@@ -181,6 +190,15 @@
         "venue": "StoneX Stadium",
         "start_utc": "2027-01-02T15:05:00Z",
         "kickoff_status": "Confirmed"
+      },
+      {
+        "date": "2027-01-10",
+        "opponent": "Lions",
+        "home_away": "Home",
+        "competition": "Investec Champions Cup",
+        "venue": "StoneX Stadium",
+        "start_utc": "2027-01-10T15:15:00Z",
+        "kickoff_status": "Confirmed"
       }
     ]
   },
@@ -191,7 +209,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-20T07:30:41.292852Z",
+    "retrieved_at_utc": "2026-12-20T11:59:25.538905Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
