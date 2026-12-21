@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T07:31:36.071907Z",
+  "generated_at_utc": "2026-12-21T14:57:28.506355Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -25,6 +25,12 @@
           "competition": "Gallagher Prem",
           "result": "W",
           "score": "Gloucester Rugby 24–37 Saracens Men"
+        },
+        {
+          "date": "2026-12-12",
+          "competition": "Investec Champions Cup",
+          "result": "L",
+          "score": "Saracens Men 26–29 La Rochelle"
         }
       ],
       "lineup": {
@@ -64,6 +70,12 @@
           "competition": "Gallagher Prem",
           "result": "W",
           "score": "Gloucester Rugby 24–37 Saracens Men"
+        },
+        {
+          "date": "2026-12-12",
+          "competition": "Investec Champions Cup",
+          "result": "L",
+          "score": "Saracens Men 26–29 La Rochelle"
         }
       ],
       "lineup": {
@@ -140,6 +152,12 @@
           "competition": "Gallagher Prem",
           "result": "W",
           "score": "Gloucester Rugby 24–37 Saracens Men"
+        },
+        {
+          "date": "2026-12-12",
+          "competition": "Investec Champions Cup",
+          "result": "L",
+          "score": "Saracens Men 26–29 La Rochelle"
         }
       ],
       "lineup": {
@@ -158,7 +176,7 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-21T07:31:36.071907Z",
+    "retrieved_at_utc": "2026-12-21T14:57:28.506355Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [
@@ -170,6 +188,15 @@
         "venue": "Kingsholm",
         "result": "W",
         "score": "Gloucester Rugby 24–37 Saracens Men"
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "La Rochelle",
+        "home_away": "Home",
+        "competition": "Investec Champions Cup",
+        "venue": "StoneX Stadium",
+        "result": "L",
+        "score": "Saracens Men 26–29 La Rochelle"
       }
     ],
     "upcoming_fixtures": [
@@ -209,7 +236,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2026-12-21T07:31:36.071907Z",
+    "retrieved_at_utc": "2026-12-21T14:57:28.506355Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
