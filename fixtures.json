@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T14:51:29.472035Z",
+  "generated_at_utc": "2027-01-02T13:29:52.415453Z",
   "sources": [
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=137123",
     "https://www.thesportsdb.com/api/v1/json/3/eventsnext.php?id=135208",
@@ -151,7 +151,7 @@
   "saracens_season": {
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2027-01-01T14:51:29.472035Z",
+    "retrieved_at_utc": "2027-01-02T13:29:52.415453Z",
     "source": "Saracens official fixtures",
     "source_url": "https://saracens.com/fixtures-results/",
     "recent_results": [
@@ -193,7 +193,7 @@
     "season_id": 202601,
     "status": "current",
     "stale": false,
-    "retrieved_at_utc": "2027-01-01T14:51:29.472035Z",
+    "retrieved_at_utc": "2027-01-02T13:29:52.415453Z",
     "source": "PREM Rugby official standings",
     "source_url": "https://www.premrugby.com/standings",
     "teams": [
@@ -219,14 +219,34 @@
       },
       {
         "position": 2,
-        "team": "Bristol Bears",
-        "played": 8,
+        "team": "Gloucester Rugby",
+        "played": 9,
         "won": 6,
         "drawn": 0,
-        "lost": 2,
-        "points_for": 219,
-        "points_against": 164,
-        "points_difference": 55,
+        "lost": 3,
+        "points_for": 301,
+        "points_against": 184,
+        "points_difference": 117,
+        "try_bonus_points": 6,
+        "losing_bonus_points": 1,
+        "bonus_points": 7,
+        "points": 31,
+        "form": [
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "position": 3,
+        "team": "Bristol Bears",
+        "played": 9,
+        "won": 6,
+        "drawn": 0,
+        "lost": 3,
+        "points_for": 224,
+        "points_against": 198,
+        "points_difference": 26,
         "try_bonus_points": 5,
         "losing_bonus_points": 1,
         "bonus_points": 6,
@@ -234,11 +254,11 @@
         "form": [
           "W",
           "W",
-          "W"
+          "L"
         ]
       },
       {
-        "position": 3,
+        "position": 4,
         "team": "Saracens",
         "played": 8,
         "won": 5,
@@ -255,26 +275,6 @@
           "W",
           "W",
           "L"
-        ]
-      },
-      {
-        "position": 4,
-        "team": "Gloucester Rugby",
-        "played": 8,
-        "won": 5,
-        "drawn": 0,
-        "lost": 3,
-        "points_for": 267,
-        "points_against": 179,
-        "points_difference": 88,
-        "try_bonus_points": 5,
-        "losing_bonus_points": 1,
-        "bonus_points": 6,
-        "points": 26,
-        "form": [
-          "W",
-          "L",
-          "W"
         ]
       },
       {
